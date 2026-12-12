@@ -1,89 +1,96 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Jayden Pope's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Jayden Pope
+Computer Science student at Brigham Young University - Idaho.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:raylaser2@gmail.com">raylaser2@gmail.com</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Pursuing a Bachelor's in Computer Science at BYU - Idaho
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
+C#, Python, Data Science, AI Development, Software Engineering
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+**Neuroengineering:** I have read and written papers on neural implants and hope to pursue a doctorate in Neuroengineering.
+
+**Computer Science:** I chose Computer Science because of how diverse the field is. Learning about anything and everything to do with computers is fulfilling.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`November 2025 - Present`
+__Brigham Young University - Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Bachelor's in Computer Science
 
-- Sizar
+`August 2022 - June 2024`
+__Pierce College at Fort Steilacoom__, Steilacoom, WA
 
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- Associate's in Computer Science
 
 
+## Work Experience
 
-## Awards
+`July 2022 - August 2025`
+__Chick-fil-A Restaurants__, Lakewood, WA
 
-`2012`
-President, *Royal Society*, London, UK
+- Food Preparation Worker
+- Worked as a Food Preparation worker in an independent role for 3 years
+- Managed an individual kitchen section while supporting 2 teams at the same time
+- Communicated with Front and Back of House to meet the needs of 3 teams
+- Trained other employees in the Food Prep role for long-term employment
 
-Associate, *French Academy of Science*, Paris, France
+`September 2021`
+__Impact Concessions__, Puyallup, WA
 
+- Food Prep Assistant
+- Cooked food in multiple booths, working with hot equipment and heavy trays for 5 hours at a time
 
+`September 2017 - June 2019`
+__Pioneer Middle School__, DuPont, WA
 
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Food Prep Assistant
+- Prepared lunches for middle school students for 2 years
 
 
-## Occupation
+## Skills
 
-`1600`
-__Royal Mint__, London
+- C#
+- Python
+- Data Science
+- AI Development
+- Software Engineering
+- Communication
+- Teamwork
 
-- Warden
-- Minted coins
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+## Certifications and Licenses
 
+- Driver's License
+- Food Handler Certification
+
+
+## Community Involvement
+
+- Served a mission for The Church of Jesus Christ of Latter-day Saints
+- Served in a variety of leadership positions at church
+- Performed community service for church members, helping with a variety of tasks
+
+
+## Additional Information
+
+- Authorized to work in the US for any employer
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
